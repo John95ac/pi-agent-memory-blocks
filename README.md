@@ -22,7 +22,7 @@ I also built this to make my personal assistant system functional — the kind t
 
 ## Video Presentation
 
-<video src="assets/pi-agent-memory-blocks.mp4" controls width="100%"></video>
+https://github.com/user-attachments/assets/3bd88edd-8df4-4278-b137-b843843a0a3a
 
 ## Features
 
